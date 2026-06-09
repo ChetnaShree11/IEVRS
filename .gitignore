@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+test_env/
+venv/
+env/
+.venv
+
+# Environment files
+.env
+.env.*
+!.env.example
+!*/.env.example
+
+# VS Code
+.vscode/
+
+# SQLite databases
+*.sqlite3
+*.db
+ievrs.db
+
+# Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# Mac
+.DS_Store
